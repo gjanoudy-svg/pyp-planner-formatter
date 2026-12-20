@@ -17,6 +17,14 @@ It currently ships with the **ManageBac default PYP Unit of Inquiry template**. 
 
 No dependencies. Works in Node 18+ and in the browser.
 
+## Install
+
+```bash
+npm install github:gjanoudy-svg/pyp-planner-formatter
+```
+
+Or copy the `src` folder into your project.
+
 ## Example
 
 ```js
